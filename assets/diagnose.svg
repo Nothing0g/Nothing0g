@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216">
+<title>Turbine maintenance</title><style>
+.head{transform-origin:104px 148px;animation:nod 5s ease-in-out infinite}
+.blink{transform-origin:110px 111px;animation:blink 4.7s infinite}
+.hand{animation:tap .65s ease-in-out infinite alternate}
+.lens{animation:scan 5s ease-in-out infinite}
+.spin{transform-origin:811px 105px;animation:spin 13s linear infinite}
+.trace{animation:dash 5s linear infinite}
+.bar{transform-origin:0 156px;animation:grow 4s ease-in-out infinite}
+@keyframes grow{0%,100%{transform:scaleY(.55)}45%,65%{transform:scaleY(1)}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tap{to{transform:translateY(5px)}}
+@keyframes scan{0%,100%{transform:translate(-10px,6px)}45%,65%{transform:translate(9px,-9px)}}
+@keyframes blink{0%,28%,33%,100%{transform:scaleY(1)}30%,31%{transform:scaleY(.06)}}
+@keyframes nod{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg) translateY(3px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}.blink,.head{animation-delay:-1.64s}</style>
+<clipPath id="edge"><rect width="1000" height="216" rx="20"/></clipPath><g clip-path="url(#edge)">
+<rect width="1000" height="216" fill="#221a19"/>
+<g fill="#ffefd7"><text x="48" y="65" font-family="monospace" letter-spacing="3" font-size="20">02 / DIAGNOSTICS</text>
+<text x="43" y="144" font-family="Georgia,serif" font-style="italic" font-size="54" textLength="432" lengthAdjust="spacingAndGlyphs">Turbine maintenance</text></g>
+<g stroke="#ffb489" stroke-width="3" fill="none"><circle cx="811" cy="105" r="76" opacity=".45"/><circle cx="811" cy="105" r="14"/><g class="spin"><path transform="rotate(0 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(40 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(80 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(120 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(160 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(200 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(240 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(280 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/><path transform="rotate(320 811 105)" d="M812 84Q841 62 822 42L805 46Q819 62 804 84Z"/></g></g>
+<g transform="translate(503 4)"><g stroke="#351c14" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#100e0f" stroke="#442b22" d="M27 235Q28 158 92 151H117Q172 157 175 235Z"/>
+<path fill="#975539" d="M86 127L83 156Q105 176 123 157L118 130Z"/>
+<path fill="#482719" d="M86 130L86 144L121 157L119 131Z"/>
+<g class="head">
+<path fill="#9b593c" d="M47 77Q37 12 121 34Q179 37 169 97Q190 128 120 151Q89 151 61 130C36 143 22 90 48 99Z"/>
+<path d="M41 108q8 4 9 13" fill="none"/>
+<path fill="#090809" d="M42 99Q28 101 22 96Q31 95 24 81L17 88Q9 67 30 58Q18 59 11 51C39 49 33 33 55 36Q74 6 99 12Q134 21 139 6L136 20C153 10 161 39 178 26L171 39C190 55 179 68 200 68Q195 77 181 78Q192 88 167 98L170 80Q148 88 138 69L143 86C114 88 109 71 109 48Q100 61 87 60Q68 75 84 92L64 93L65 102Q51 95 42 99Z"/>
+<path d="M128 29Q160 39 142 60M54 83Q48 73 53 63M56 40L71 34" stroke="#462a20" fill="none"/>
+<path fill="#070607" d="M51 30Q38 12 29 27Z"/>
+<path d="M74 103Q89 96 103 98M134 96Q146 92 157 94" fill="none" stroke-width="5"/>
+<g class="blink">
+<path fill="#ffe8d2" stroke="none" d="M74 108L104 103L103 121Q75 125 74 108M135 101L158 99Q159 118 134 116Z"/>
+<path fill="#100b0a" stroke-width="1.6" d="M90 106L104 103L103 121L89 121Z M144 100L155 99L154 113L143 116Z"/>
+</g></g></g><path stroke="#281713" stroke-width="3" fill="#ac1b22" d="M136 181L182 169L198 226H145L90 202L101 165Z"/><path fill="none" stroke="#ffdfbb" stroke-width="4" d="M104 163L141 178L182 166M141 180L150 221"/><path fill="#100e0f" stroke="#492b21" stroke-width="3" d="M43 191Q39 213 92 229L120 183L99 165L74 187"/><path fill="#9b593c" stroke="#351c14" stroke-width="3" d="M97 167Q98 148 108 143L132 138Q141 142 126 149Q135 158 114 175Z"/></g></g></svg>
